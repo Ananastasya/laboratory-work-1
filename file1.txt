@@ -1,1 +1,1 @@
-����� �� person1 � file1.txt
+Текст от person1 и person3 (конфликт решен)
