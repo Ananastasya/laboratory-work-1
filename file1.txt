@@ -1,1 +1,1 @@
-Информация от person2
+Текст от person3 в file1.txt
